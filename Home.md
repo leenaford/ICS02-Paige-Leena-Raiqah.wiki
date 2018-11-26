@@ -1,17 +1,17 @@
 Welcome to the ICS02-Paige-Leena-Raiqah wiki!
 
-We are using the:
+<b>We are using the</b>:
 ->Javascript
 -> HTML
 ->CSS
 -> P5.js Library
 
-Group Members:
+<b>Group Members</b>:
 -> Paige
 -> Raiqah
 -> Leena
 
-Class it was for:
+<b>Class it was for</b>:
 -> ICS02
 
 Purpose of the game:
